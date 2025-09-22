@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    padding: 1rem;
+    color: #333;
+}
+
+.kanban {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.coluna {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease;
+}
+
+.coluna h2 {
+    margin: 0;
+    padding: 1rem;
+    background: #0077cc;
+    color: white;
+    border-radius: 8px 8px 0 0;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.nova-tarefa {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    align-items: center;
+}
+
+.nova-tarefa input {
+    flex: 1;
+    margin: 0 auto;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    width: 70%;
+}
+
+.nova-tarefa button {
+    flex: 0 0 80px;
+    padding: 0.5rem;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.nova-tarefa button:hover {
+    background: #005fa3;
+    transform: scale(1.05);
+}
+
+.cards {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    min-height: 200px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.card {
+    background: #e9ecef;
+    padding: .8rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: grab;
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    background: #dee2e6;
+}
+
+.total{
+    padding: 10px;
+    text-align: end;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 900px) {
+    .kanban {
+        justify-content: flex-start;
+    }
+    .coluna {
+        width: 45%; 
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .kanban {
+        flex-direction: column;
+        align-items: center;
+    }
+    .coluna {
+        width: 90%; 
+        min-height: auto;
+    }
+    .nova-tarefa {
+        flex-direction: column;
+        gap: .5rem;
+        width: 100%;
+    }
+    .nova-tarefa input, 
+    .nova-tarefa button {
+        margin: 0 auto;
+        width: 60%;
+        flex: none;
+    }
+}

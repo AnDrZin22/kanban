@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadro Kanban</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Quadro Kanban</h1>
+
+  <main class="kanban">
+    <div class="coluna">
+      <h2>Novas Tarefas</h2>
+      <div class="nova-tarefa">
+        <input type="text" id="inputTarefa" placeholder="Digite uma nova tarefa...">
+        <button id="btnAdicionar">Adicionar</button>
+      </div>
+      <div class="cards" id="novas"></div>
+      <div class="total">Total:</div>
+    </div>
+
+    <div class="coluna">
+      <h2>A Fazer</h2>
+      <div class="cards" id="afazer"></div>
+      <div class="total">Total:</div>
+
+    </div>
+
+    <div class="coluna">
+      <h2>Atendimento</h2>
+      <div class="cards" id="atendimento"></div>
+      <div class="total">Total:</div>
+
+    </div>
+
+    <div class="coluna">
+      <h2>Conclusão</h2>
+      <div class="cards" id="conclusao"></div>
+      <div class="total">Total:</div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
